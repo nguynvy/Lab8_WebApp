@@ -1,0 +1,32 @@
+### 1. Lấy danh sách (GET All)
+GET http://localhost:8080/api/customers
+
+### 2. Lấy 1 người (GET ID)
+GET http://localhost:8080/api/customers/1
+
+### 3. Tạo mới (POST)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "customerCode": "C006",
+  "fullName": "David Miller",
+  "email": "david.miller@example.com",
+  "phone": "+15550106",
+  "address": "999 Broadway"
+}
+
+### 4. Sửa (PUT) - Nhớ đổi số 6 thành ID vừa tạo
+PUT http://localhost:8080/api/customers/6
+Content-Type: application/json
+
+{
+  "customerCode": "C006",
+  "fullName": "David Miller VIP",
+  "email": "david.vip@example.com",
+  "phone": "+15550106",
+  "address": "New Address"
+}
+
+### 5. Xóa (DELETE)
+DELETE http://localhost:8080/api/customers/6

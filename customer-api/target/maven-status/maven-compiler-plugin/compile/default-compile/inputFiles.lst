@@ -1,0 +1,13 @@
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/CustomerApiApplication.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/controller/CustomerRestController.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/dto/CustomerRequestDTO.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/dto/CustomerResponseDTO.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/dto/ErrorResponseDTO.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/entity/Customer.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/entity/CustomerStatus.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/exception/DuplicateResourceException.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/exception/GlobalExceptionHandler.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/exception/ResourceNotFoundException.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/repository/CustomerRepository.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/service/CustomerService.java
+/Users/bebot/Documents/web lab/lab8/product-management/customer-api/src/main/java/com/example/customer_api/service/CustomerServiceImpl.java
